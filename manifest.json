@@ -15,49 +15,49 @@
   ],
   "icons": [
     {
-      "src": "icons/icon-72.png?v=2",
+      "src": "icons/icon-72.png?v=3",
       "sizes": "72x72",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icons/icon-96.png?v=2",
+      "src": "icons/icon-96.png?v=3",
       "sizes": "96x96",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icons/icon-128.png?v=2",
+      "src": "icons/icon-128.png?v=3",
       "sizes": "128x128",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icons/icon-144.png?v=2",
+      "src": "icons/icon-144.png?v=3",
       "sizes": "144x144",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icons/icon-152.png?v=2",
+      "src": "icons/icon-152.png?v=3",
       "sizes": "152x152",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icons/icon-192.png?v=2",
+      "src": "icons/icon-192.png?v=3",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icons/icon-384.png?v=2",
+      "src": "icons/icon-384.png?v=3",
       "sizes": "384x384",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icons/icon-512.png?v=2",
+      "src": "icons/icon-512.png?v=3",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -65,14 +65,14 @@
   ],
   "screenshots": [
     {
-      "src": "icons/screenshot-wide.png?v=2",
+      "src": "icons/screenshot-wide.png?v=3",
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
       "label": "Dashboard Financer Pro"
     },
     {
-      "src": "icons/screenshot-narrow.png?v=2",
+      "src": "icons/screenshot-narrow.png?v=3",
       "sizes": "390x844",
       "type": "image/png",
       "form_factor": "narrow",
@@ -87,7 +87,7 @@
       "url": "/?action=nova-transacao",
       "icons": [
         {
-          "src": "icons/icon-96.png?v=2",
+          "src": "icons/icon-96.png?v=3",
           "sizes": "96x96"
         }
       ]
@@ -99,7 +99,7 @@
       "url": "/?page=dashboard",
       "icons": [
         {
-          "src": "icons/icon-96.png?v=2",
+          "src": "icons/icon-96.png?v=3",
           "sizes": "96x96"
         }
       ]

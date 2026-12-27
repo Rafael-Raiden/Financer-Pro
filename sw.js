@@ -1,5 +1,5 @@
 // ============================================================
-// Financer Pro — Service Worker v3
+// Financer Pro — Service Worker v4
 // Estratégia:
 //   • API (Google Apps Script) → sempre rede, nunca cache
 //   • index.html               → rede primeiro (pega atualização na hora),
@@ -7,7 +7,7 @@
 //   • Fontes / CDN / ícones    → cache primeiro
 // ============================================================
 
-const CACHE_STATIC = 'financer-static-v5';
+const CACHE_STATIC = 'financer-static-v6';
 
 // Caminhos RELATIVOS ao sw.js: funciona na raiz do domínio (Vercel) e
 // também em subpastas (ex.: GitHub Pages em /financer-pro/).
@@ -15,12 +15,11 @@ const PRECACHE_URLS = [
   './',
   'index.html',
   'manifest.json',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
-  'icons/apple-touch-icon.png',
+  'fonts/icones-br.woff2',
+  'icons/icon-96.png?v=3',
+  'icons/icon-192.png?v=3',
   'https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..700&display=swap',
   'https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js',
-  'https://cdn.jsdelivr.net/npm/@flaticon/flaticon-uicons@3.3.1/css/bold/rounded.css',
 ];
 
 // ── INSTALL ───────────────────────────────────────────────────
@@ -73,7 +72,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Google Fonts e CDN — cache primeiro
-  if (host === 'fonts.googleapis.com' || host === 'fonts.gstatic.com' || host === 'cdnjs.cloudflare.com' || host === 'cdn.jsdelivr.net') {
+  if (host === 'fonts.googleapis.com' || host === 'fonts.gstatic.com' || host === 'cdnjs.cloudflare.com') {
     event.respondWith(
       caches.match(request).then((cached) =>
         cached || fetch(request).then((response) => guardarNoCache(request, response))
